@@ -8,8 +8,7 @@ This project is a static web game (`index.html`), so deployment is simple.
 3. A public URL is created immediately
 
 ## GitHub Pages (auto deploy on push)
-This repo already includes a Pages workflow:
-- `.github/workflows/deploy-pages.yml`
+Use branch deploy (no workflow scope needed).
 
 Follow these commands from the project folder:
 
@@ -25,8 +24,10 @@ git push -u origin main
 Then in GitHub:
 1. Open your repository
 2. Go to `Settings` -> `Pages`
-3. Under `Build and deployment`, set `Source` to `GitHub Actions`
-4. Wait for workflow `Deploy static site to GitHub Pages` to pass
+3. Under `Build and deployment`, set:
+   - `Source`: `Deploy from a branch`
+   - `Branch`: `main` and `/ (root)`
+4. Save and wait about 1-2 minutes
 5. Your site will be available at:
    - `https://<YOUR_ID>.github.io/<YOUR_REPO>/`
 
